@@ -282,10 +282,8 @@ var description =
   "时区: " + timezone;
 
 // 返回 QX
-var ip = obj.query || "NO_IP";
-
 $done({
-  title: "IP地址：" + ip,
-  subtitle: "GEO脚本测试成功",
-  description: "API返回IP：" + ip
+  title: "TEST-123456",
+  subtitle: "NEW-SCRIPT-LOADED",
+  description: "如果看到这段文字，说明新脚本已经执行"
 });
